@@ -1,5 +1,5 @@
 {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "sizes": [
         {
             "label": "M",
@@ -49,11 +49,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/AKIRA-ACT-240x240.jpg"
         },
         {
-            "name": "Saison 2026",
-            "style": "Harvest Saison",
-            "beerId": "harvest_brew/saison-2026",
-            "url": "https://hopkotan.com/harvest_brew/saison-2026/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg"
+            "name": "走馬橙",
+            "style": "Botanical Lager",
+            "beerId": "freedoms/soumatou",
+            "url": "https://hopkotan.com/freedoms/soumatou/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/d1d99994e4bb3398eabfc797c04d71b5-240x240.jpg"
         },
         {
             "name": "Rauch 2026",
