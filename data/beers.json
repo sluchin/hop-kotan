@@ -5841,17 +5841,6 @@
         "ibu": 22
     },
     {
-        "id": "harvest_brew/saison-2026",
-        "series": "HARVEST_BREW",
-        "name": "Saison 2026",
-        "style": "Harvest Saison",
-        "url": "https://hopkotan.com/harvest_brew/saison-2026/",
-        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg",
-        "released": null,
-        "abv": 6.5,
-        "ibu": 30
-    },
-    {
         "id": "harvest_brew/rauch-2026",
         "series": "HARVEST_BREW",
         "name": "Rauch 2026",
@@ -5861,6 +5850,17 @@
         "released": null,
         "abv": 5.0,
         "ibu": 28
+    },
+    {
+        "id": "harvest_brew/saison-2026",
+        "series": "HARVEST_BREW",
+        "name": "Saison 2026",
+        "style": "Harvest Saison",
+        "url": "https://hopkotan.com/harvest_brew/saison-2026/",
+        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg",
+        "released": null,
+        "abv": 6.5,
+        "ibu": 30
     },
     {
         "id": "originalsplus/epana-6",
