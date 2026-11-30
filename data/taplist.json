@@ -1,5 +1,5 @@
 {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "sizes": [
         {
             "label": "M",
@@ -42,11 +42,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
         },
         {
-            "name": "AKIRA ACT",
-            "style": "Belgian Tripel",
-            "beerId": "freedoms/akira-act",
-            "url": "https://hopkotan.com/freedoms/akira-act/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/AKIRA-ACT-240x240.jpg"
+            "name": "Kotan’s Brut Returns",
+            "style": "Brut Beer",
+            "beerId": "freedoms/kotans-brut-returns",
+            "url": "https://hopkotan.com/freedoms/kotans-brut-returns/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/06/Kotans-Brut-Returns-240x240.jpg"
         },
         {
             "name": "走馬橙",
@@ -84,11 +84,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/11/mashi-mashi-240x240.jpg"
         },
         {
-            "name": "CoCo麦",
-            "style": "Coconut Wheat Ale",
-            "beerId": "freedoms/coco麦",
-            "url": "https://hopkotan.com/freedoms/coco%e9%ba%a6/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/01/92ed0193de8387cecb4a56e37026cb6d-240x240.jpg"
+            "name": "青嵐",
+            "style": "Cold IPA",
+            "beerId": "freedoms/seiran",
+            "url": "https://hopkotan.com/freedoms/seiran/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/03/744906b57967c683271c3c1d80c9fdf7-240x240.jpg"
         },
         {
             "name": "BEER KOTAN IPA",
