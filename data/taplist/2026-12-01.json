@@ -1,0 +1,101 @@
+{
+    "date": "2026-12-01",
+    "sizes": [
+        {
+            "label": "M",
+            "ml": 310,
+            "yen": 750
+        },
+        {
+            "label": "L",
+            "ml": 420,
+            "yen": 900
+        }
+    ],
+    "taps": [
+        {
+            "name": "upopo",
+            "style": "PILSNER",
+            "beerId": "originals/upopo",
+            "url": "https://hopkotan.com/originals/#upopo",
+            "imageUrl": "https://hopkotan.com/img/tap-upopo.jpg"
+        },
+        {
+            "name": "nonno",
+            "style": "PALE ALE",
+            "beerId": "originals/nonno",
+            "url": "https://hopkotan.com/originals/#nonno",
+            "imageUrl": "https://hopkotan.com/img/tap-nonno.jpg"
+        },
+        {
+            "name": "haskap",
+            "style": "FRUITS ALE",
+            "beerId": "originals/haskap",
+            "url": "https://hopkotan.com/originals/#haskap",
+            "imageUrl": "https://hopkotan.com/img/tap-haskap.jpg"
+        },
+        {
+            "name": "kunne (HOP KOTAN ORIGINALS)",
+            "style": "Schwarz",
+            "beerId": "freedoms/kunne-hop-kotan-originals",
+            "url": "https://hopkotan.com/freedoms/kunne-hop-kotan-originals/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
+        },
+        {
+            "name": "Kotan’s Brut Returns",
+            "style": "Brut Beer",
+            "beerId": "freedoms/kotans-brut-returns",
+            "url": "https://hopkotan.com/freedoms/kotans-brut-returns/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/06/Kotans-Brut-Returns-240x240.jpg"
+        },
+        {
+            "name": "走馬橙",
+            "style": "Botanical Lager",
+            "beerId": "freedoms/soumatou",
+            "url": "https://hopkotan.com/freedoms/soumatou/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/d1d99994e4bb3398eabfc797c04d71b5-240x240.jpg"
+        },
+        {
+            "name": "BEER KOTAN IPA -Grateful Haze-",
+            "style": "Hazy IPA",
+            "beerId": "freedoms/beer-kotan-ipa-grateful-haze",
+            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa-grateful-haze/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/BEER-KOTAN-IPA-Grateful-Haze--240x240.jpg"
+        },
+        {
+            "name": "金剛力士",
+            "style": "Double IPA",
+            "beerId": "freedoms/kongorikishi",
+            "url": "https://hopkotan.com/freedoms/kongorikishi/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/11/4c14e731830dda5e20e775ec9dffded7-240x240.jpg"
+        },
+        {
+            "name": "Rosy Fizz",
+            "style": "Berllner Weisse",
+            "beerId": "freedoms/rosy-fizz",
+            "url": "https://hopkotan.com/freedoms/rosy-fizz/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/09/Rosy-Fizz-1-240x240.jpg"
+        },
+        {
+            "name": "AKIRA囃子",
+            "style": "Märzenbier",
+            "beerId": "freedoms/akira-bayashi",
+            "url": "https://hopkotan.com/freedoms/akira-bayashi/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/55c844fe1bfbfe299461c94961a98ab1-240x240.jpg"
+        },
+        {
+            "name": "青嵐",
+            "style": "Cold IPA",
+            "beerId": "freedoms/seiran",
+            "url": "https://hopkotan.com/freedoms/seiran/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/03/744906b57967c683271c3c1d80c9fdf7-240x240.jpg"
+        },
+        {
+            "name": "BEER KOTAN IPA",
+            "style": "American IPA",
+            "beerId": "freedoms/beer-kotan-ipa",
+            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2020/12/BEER-KOTAN-IPA-240x240.jpg"
+        }
+    ]
+}
