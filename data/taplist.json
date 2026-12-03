@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "sizes": [
         {
             "label": "M",
@@ -42,11 +42,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
         },
         {
-            "name": "Kotan’s Brut Returns",
-            "style": "Brut Beer",
-            "beerId": "freedoms/kotans-brut-returns",
-            "url": "https://hopkotan.com/freedoms/kotans-brut-returns/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/06/Kotans-Brut-Returns-240x240.jpg"
+            "name": "AKIRA in Wonderland",
+            "style": "Weizen",
+            "beerId": "freedoms/akira-in-wonderland",
+            "url": "https://hopkotan.com/freedoms/akira-in-wonderland/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/AKIRA-in-Wonderland-240x240.jpg"
         },
         {
             "name": "走馬橙",
@@ -56,11 +56,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/d1d99994e4bb3398eabfc797c04d71b5-240x240.jpg"
         },
         {
-            "name": "BEER KOTAN IPA -Grateful Haze-",
-            "style": "Hazy IPA",
-            "beerId": "freedoms/beer-kotan-ipa-grateful-haze",
-            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa-grateful-haze/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/BEER-KOTAN-IPA-Grateful-Haze--240x240.jpg"
+            "name": "正面突破",
+            "style": "Munich Helles",
+            "beerId": "freedoms/shoumentoppa",
+            "url": "https://hopkotan.com/freedoms/shoumentoppa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/f39da6ae78980ff4a22dbbb0effd22ed-240x240.jpg"
         },
         {
             "name": "金剛力士",
