@@ -27,7 +27,7 @@ const val MENU_MESSAGE = "hopkotan:menu:"
 
 /**
  * ページに入れるスクリプト. 「注文数を選ぶ」が押されたら, 注文の画面の文字の候補 (画面の上の見出しと,
- * ボタンの外側の部品の文字. 狭い順) を, コンソールのメッセージでアプリに渡す (ページから, アプリの機能を
+ * ボタンの外側の部品の, ボタンより手前の文字. 狭い順) を, コンソールのメッセージでアプリに渡す (ページから, アプリの機能を
  * 呼べる窓口は作らない). また, ページの中身が変わって, 1 秒落ち着いたら, ページの文字を渡す (メニューは,
  * ページを開いたあとに組み立てられるため. 文字が前と同じなら渡さない). 2 回入れても 1 回だけ動く.
  */
@@ -43,11 +43,16 @@ private val ORDER_WATCH_SCRIPT =
         [0.25, 0.5].forEach(function (x) {
           [24, 48, 72, 96].forEach(function (y) {
             var element = document.elementFromPoint(window.innerWidth * x, y);
-            if (element && element.innerText) texts.push(element.innerText);
+            // ページ全体に近い大きな部品は, 別のビールも含むので, 使わない
+            if (element && element.innerText && element.innerText.length <= 2000) texts.push(element.innerText);
           });
         });
+        // ボタンより手前の文字 (名前は, ボタンの前にある. 後ろには, 次のビールが続くことがある)
         for (var node = button.parentElement; node && node !== document.body; node = node.parentElement) {
-          var text = node.innerText || '';
+          var range = document.createRange();
+          range.setStart(node, 0);
+          range.setEndBefore(button);
+          var text = range.toString();
           if (text.length <= 2000) texts.push(text);
         }
         console.log('$ORDER_MESSAGE' + JSON.stringify(texts));

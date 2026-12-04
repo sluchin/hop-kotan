@@ -77,4 +77,41 @@ class MenuMatcherTest {
         assertEquals(emptyList(), MenuMatcher.findOrdered(listOf("none"), listOf(upopo), beers))
         assertEquals(emptyList(), MenuMatcher.findOrdered(emptyList(), listOf(upopo), beers))
     }
+
+    /** 1 つの候補に複数のビールがあれば, 名前の終わりが一番後ろ (注文のボタンに一番近い) のビールだけを返す. */
+    @Test
+    fun findOrderedKeepsTheNearest() {
+        val taps = listOf(upopo, harvest, Tap("篝火 Kagaribi", "Alt", "freedoms/kagaribi"))
+
+        assertEquals(
+            listOf("Harvest Brew"),
+            MenuMatcher
+                .findOrdered(
+                    listOf("upopo ¥750\nHarvest Brew ¥700\nM L"),
+                    taps,
+                    emptyList(),
+                ).map {
+                    it.name
+                },
+        )
+        // 日本語の読みを挟んだ名前も, 位置で比べる
+        val kampoca = Tap("kampoca 2026", "Ale", "originalsplus/kampoca-2026")
+        assertEquals(
+            listOf("kampoca 2026"),
+            MenuMatcher
+                .findOrdered(
+                    listOf("upopo\nカンポチャ kampoca 2026"),
+                    listOf(upopo, kampoca),
+                    emptyList(),
+                ).map {
+                    it.name
+                },
+        )
+        // 終わりが同じ (名前が別の名前を含む) なら, 全て残す
+        val both = listOf(harvest, Tap("upopo Harvest Brew", "Ale"))
+        assertEquals(
+            2,
+            MenuMatcher.findOrdered(listOf("upopo Harvest Brew"), both, emptyList()).size,
+        )
+    }
 }
