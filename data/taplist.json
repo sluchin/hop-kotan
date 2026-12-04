@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "sizes": [
         {
             "label": "M",
@@ -56,13 +56,6 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/d1d99994e4bb3398eabfc797c04d71b5-240x240.jpg"
         },
         {
-            "name": "正面突破",
-            "style": "Munich Helles",
-            "beerId": "freedoms/shoumentoppa",
-            "url": "https://hopkotan.com/freedoms/shoumentoppa/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/f39da6ae78980ff4a22dbbb0effd22ed-240x240.jpg"
-        },
-        {
             "name": "金剛力士",
             "style": "Double IPA",
             "beerId": "freedoms/kongorikishi",
@@ -96,6 +89,13 @@
             "beerId": "freedoms/beer-kotan-ipa",
             "url": "https://hopkotan.com/freedoms/beer-kotan-ipa/",
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2020/12/BEER-KOTAN-IPA-240x240.jpg"
+        },
+        {
+            "name": "IT'S REALLY SHOW TIME!",
+            "style": "Dry-hopped Dortmunder",
+            "beerId": null,
+            "url": null,
+            "imageUrl": null
         }
     ]
 }
