@@ -44,6 +44,17 @@
         "ibu": 22
     },
     {
+        "id": "freedoms/its-really-show-time",
+        "series": "FREEDOMS",
+        "name": "IT’S REALLY SHOW TIME!",
+        "style": "Dry-hopped Dortmunder",
+        "url": "https://hopkotan.com/freedoms/its-really-show-time/",
+        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/ITS-REALLY-SHOW-TIME--240x240.jpg",
+        "released": "2026-12",
+        "abv": 5.5,
+        "ibu": 28
+    },
+    {
         "id": "freedoms/im-only-krush",
         "series": "FREEDOMS",
         "name": "I’m only KRUSH",
