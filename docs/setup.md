@@ -32,6 +32,61 @@ adb install -r app/build/outputs/apk/debug/hop-kotan-*-debug.apk
 
 ホストに `adb` を入れて、スマートフォンの「USB デバッグ」を有効にして、USB でつなぐ。
 
+## ホストでビルドする (Docker を使わない)
+
+JDK 17 と Android SDK をホストに入れると、Gradle で直接ビルドして、実機に入れられる。
+
+### Android SDK (cmdline-tools) のインストール
+
+SDK は `~/Android/Sdk` に入れる。
+
+1. JDK 17 を入れる (例: `sudo apt install openjdk-17-jdk`)。JRE だけでは `javac` がなく、ビルドできない。
+2. [Android Studio のダウンロードページ](https://developer.android.com/studio#command-line-tools-only) の「Command line tools only」から、Linux 用の `commandlinetools-linux-<版>_latest.zip` をダウンロードする。
+3. `cmdline-tools/latest/` の配置になるように展開する:
+
+   ```bash
+   mkdir -p ~/Android/Sdk/cmdline-tools
+   cd ~/Android/Sdk/cmdline-tools
+   unzip ~/Downloads/commandlinetools-linux-*_latest.zip
+   mv cmdline-tools latest
+   ```
+
+   `~/Android/Sdk/cmdline-tools/latest/bin/sdkmanager` ができればよい。
+
+4. ライセンスに同意して、必要なパッケージを入れる。版は `app/build.gradle.kts` の `compileSdk` と `buildToolsVersion` に合わせる:
+
+   ```bash
+   export ANDROID_HOME=~/Android/Sdk
+   $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses
+   $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-37" "build-tools;37.0.0" "platform-tools"
+   ```
+
+   パッケージ名が見つからないときは `sdkmanager --list` で確認する。
+
+5. プロジェクトに SDK の場所を教える (`local.properties` は `.gitignore` の対象):
+
+   ```bash
+   echo "sdk.dir=$HOME/Android/Sdk" > local.properties
+   ```
+
+### ビルドと実機へのインストール
+
+```bash
+./gradlew -Dorg.gradle.java.home=/usr/lib/jvm/java-17-openjdk-amd64 :app:installDebug
+```
+
+- 既定の JDK が 17 でないときだけ、`-Dorg.gradle.java.home` が要る。
+- 署名が違う同じパッケージ (`jp.hopkotan.app`) が端末にあると、`INSTALL_FAILED_UPDATE_INCOMPATIBLE` で失敗する。この場合はアンインストールして入れ直す。
+- アンインストールすると、アプリのデータが消える。端末の旧版が debuggable なら、データを退避して戻せる:
+
+  ```bash
+  # 退避 (アンインストールの前)
+  adb exec-out run-as jp.hopkotan.app tar cf - databases files shared_prefs app_webview > data.tar
+  adb uninstall jp.hopkotan.app
+  # 入れ直したあとに戻す
+  adb shell "run-as jp.hopkotan.app tar xf -" < data.tar
+  ```
+
 ## アイコンの素材 (private のサブモジュール)
 
 公式のマークから作るアイコンを使うときは private のリポジトリ `hop-kotan-assets` (自分だけが、読める) をサブモジュール `private/` として取り込む。取り込まなくても、オリジナルのアイコンでビルドできる。
