@@ -5852,6 +5852,17 @@
         "ibu": 22
     },
     {
+        "id": "originalsplus/awta-2026",
+        "series": "ORIGINALS_PLUS",
+        "name": "awta 2026",
+        "style": "Grape Sour Ale",
+        "url": "https://hopkotan.com/originalsplus/awta-2026/",
+        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/5936021631ce5abb0fe74411b2c21b6f-240x240.jpg",
+        "released": null,
+        "abv": 7.5,
+        "ibu": 10
+    },
+    {
         "id": "harvest_brew/rauch-2026",
         "series": "HARVEST_BREW",
         "name": "Rauch 2026",
