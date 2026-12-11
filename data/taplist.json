@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "sizes": [
         {
             "label": "M",
@@ -42,11 +42,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
         },
         {
-            "name": "AKIRA in Wonderland",
-            "style": "Weizen",
-            "beerId": "freedoms/akira-in-wonderland",
-            "url": "https://hopkotan.com/freedoms/akira-in-wonderland/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/AKIRA-in-Wonderland-240x240.jpg"
+            "name": "正面突破",
+            "style": "Munich Helles",
+            "beerId": "freedoms/shoumentoppa",
+            "url": "https://hopkotan.com/freedoms/shoumentoppa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/f39da6ae78980ff4a22dbbb0effd22ed-240x240.jpg"
         },
         {
             "name": "INVERSION",
@@ -70,18 +70,18 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/11/4c14e731830dda5e20e775ec9dffded7-240x240.jpg"
         },
         {
-            "name": "I FILL ME",
-            "style": "IPA",
-            "beerId": "freedoms/i-fill-me",
-            "url": "https://hopkotan.com/freedoms/i-fill-me/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/I-FILL-ME-240x240.jpg"
+            "name": "awta 2026",
+            "style": "Grape Sour Ale",
+            "beerId": "originalsplus/awta-2026",
+            "url": "https://hopkotan.com/originalsplus/awta-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/5936021631ce5abb0fe74411b2c21b6f-240x240.jpg"
         },
         {
-            "name": "篝火",
-            "style": "Düsseldorfer Alt",
-            "beerId": "freedoms/篝火",
-            "url": "https://hopkotan.com/freedoms/%e7%af%9d%e7%81%ab/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/09/f4fc55c50d9cb58c768b774f677a7066-240x240.jpg"
+            "name": "Rauch 2026",
+            "style": "Harvest Rauch",
+            "beerId": "harvest_brew/rauch-2026",
+            "url": "https://hopkotan.com/harvest_brew/rauch-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Rauch-2026-240x240.jpg"
         },
         {
             "name": "Night Walker",
