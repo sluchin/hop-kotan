@@ -1,0 +1,101 @@
+{
+    "date": "2026-12-16",
+    "sizes": [
+        {
+            "label": "M",
+            "ml": 310,
+            "yen": 750
+        },
+        {
+            "label": "L",
+            "ml": 420,
+            "yen": 900
+        }
+    ],
+    "taps": [
+        {
+            "name": "upopo",
+            "style": "PILSNER",
+            "beerId": "originals/upopo",
+            "url": "https://hopkotan.com/originals/#upopo",
+            "imageUrl": "https://hopkotan.com/img/tap-upopo.jpg"
+        },
+        {
+            "name": "nonno",
+            "style": "PALE ALE",
+            "beerId": "originals/nonno",
+            "url": "https://hopkotan.com/originals/#nonno",
+            "imageUrl": "https://hopkotan.com/img/tap-nonno.jpg"
+        },
+        {
+            "name": "haskap",
+            "style": "FRUITS ALE",
+            "beerId": "originals/haskap",
+            "url": "https://hopkotan.com/originals/#haskap",
+            "imageUrl": "https://hopkotan.com/img/tap-haskap.jpg"
+        },
+        {
+            "name": "kunne (HOP KOTAN ORIGINALS)",
+            "style": "Schwarz",
+            "beerId": "freedoms/kunne-hop-kotan-originals",
+            "url": "https://hopkotan.com/freedoms/kunne-hop-kotan-originals/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
+        },
+        {
+            "name": "正面突破",
+            "style": "Munich Helles",
+            "beerId": "freedoms/shoumentoppa",
+            "url": "https://hopkotan.com/freedoms/shoumentoppa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/f39da6ae78980ff4a22dbbb0effd22ed-240x240.jpg"
+        },
+        {
+            "name": "Fiction",
+            "style": "West Coast Pale Ale",
+            "beerId": "freedoms/fiction",
+            "url": "https://hopkotan.com/freedoms/fiction/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/03/Fiction-240x240.jpg"
+        },
+        {
+            "name": "IT’S REALLY SHOW TIME!",
+            "style": "Dry-hopped Dortmunder",
+            "beerId": "freedoms/its-really-show-time",
+            "url": "https://hopkotan.com/freedoms/its-really-show-time/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/ITS-REALLY-SHOW-TIME--240x240.jpg"
+        },
+        {
+            "name": "epana #6",
+            "style": "Coffee Ale (Ordinary Bitter)",
+            "beerId": "originalsplus/epana-6",
+            "url": "https://hopkotan.com/originalsplus/epana-6/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/epana-6-240x240.jpg"
+        },
+        {
+            "name": "awta 2026",
+            "style": "Grape Sour Ale",
+            "beerId": "originalsplus/awta-2026",
+            "url": "https://hopkotan.com/originalsplus/awta-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/5936021631ce5abb0fe74411b2c21b6f-240x240.jpg"
+        },
+        {
+            "name": "Rauch 2026",
+            "style": "Harvest Rauch",
+            "beerId": "harvest_brew/rauch-2026",
+            "url": "https://hopkotan.com/harvest_brew/rauch-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Rauch-2026-240x240.jpg"
+        },
+        {
+            "name": "Saison 2026",
+            "style": "Harvest Saison",
+            "beerId": "harvest_brew/saison-2026",
+            "url": "https://hopkotan.com/harvest_brew/saison-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg"
+        },
+        {
+            "name": "BEER KOTAN IPA",
+            "style": "American IPA",
+            "beerId": "freedoms/beer-kotan-ipa",
+            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2020/12/BEER-KOTAN-IPA-240x240.jpg"
+        }
+    ]
+}
