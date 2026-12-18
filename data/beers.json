@@ -55,6 +55,17 @@
         "ibu": 28
     },
     {
+        "id": "freedoms/tonari-no-sibahu-ha-hoppy",
+        "series": "FREEDOMS",
+        "name": "隣の芝生は苦い",
+        "style": "West Coast IPA",
+        "url": "https://hopkotan.com/freedoms/tonari-no-sibahu-ha-hoppy/",
+        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/fc04062f0e0881e413088db20c68342c-240x240.jpg",
+        "released": "2026-12",
+        "abv": 6.0,
+        "ibu": 60
+    },
+    {
         "id": "freedoms/im-only-krush",
         "series": "FREEDOMS",
         "name": "I’m only KRUSH",
@@ -5852,17 +5863,6 @@
         "ibu": 22
     },
     {
-        "id": "originalsplus/epana-6",
-        "series": "ORIGINALS_PLUS",
-        "name": "epana #6",
-        "style": "Coffee Ale (Ordinary Bitter)",
-        "url": "https://hopkotan.com/originalsplus/epana-6/",
-        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/epana-6-240x240.jpg",
-        "released": null,
-        "abv": 4.5,
-        "ibu": 22
-    },
-    {
         "id": "originalsplus/awta-2026",
         "series": "ORIGINALS_PLUS",
         "name": "awta 2026",
@@ -5872,6 +5872,17 @@
         "released": null,
         "abv": 7.5,
         "ibu": 10
+    },
+    {
+        "id": "originalsplus/epana-6",
+        "series": "ORIGINALS_PLUS",
+        "name": "epana #6",
+        "style": "Coffee Ale (Ordinary Bitter)",
+        "url": "https://hopkotan.com/originalsplus/epana-6/",
+        "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/epana-6-240x240.jpg",
+        "released": null,
+        "abv": 4.5,
+        "ibu": 22
     },
     {
         "id": "harvest_brew/rauch-2026",
