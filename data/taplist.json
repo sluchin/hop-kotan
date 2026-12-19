@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "sizes": [
         {
             "label": "M",
@@ -56,18 +56,18 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/AKIRA-ACT-240x240.jpg"
         },
         {
-            "name": "IT’S REALLY SHOW TIME!",
-            "style": "Dry-hopped Dortmunder",
-            "beerId": "freedoms/its-really-show-time",
-            "url": "https://hopkotan.com/freedoms/its-really-show-time/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/ITS-REALLY-SHOW-TIME--240x240.jpg"
+            "name": "AKIRA in Wonderland",
+            "style": "Weizen",
+            "beerId": "freedoms/akira-in-wonderland",
+            "url": "https://hopkotan.com/freedoms/akira-in-wonderland/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/AKIRA-in-Wonderland-240x240.jpg"
         },
         {
-            "name": "epana #6",
-            "style": "Coffee Ale (Ordinary Bitter)",
-            "beerId": "originalsplus/epana-6",
-            "url": "https://hopkotan.com/originalsplus/epana-6/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/epana-6-240x240.jpg"
+            "name": "AKIRA ドロップス",
+            "style": "American IPA",
+            "beerId": "freedoms/akira-drops",
+            "url": "https://hopkotan.com/freedoms/akira-drops/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/d0b38933e30fa3fb8c38b5e4dada681a-240x240.jpg"
         },
         {
             "name": "AKIRA囃子",
