@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "sizes": [
         {
             "label": "M",
@@ -63,11 +63,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/AKIRA-in-Wonderland-240x240.jpg"
         },
         {
-            "name": "AKIRA ドロップス",
-            "style": "American IPA",
-            "beerId": "freedoms/akira-drops",
-            "url": "https://hopkotan.com/freedoms/akira-drops/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/11/d0b38933e30fa3fb8c38b5e4dada681a-240x240.jpg"
+            "name": "単勝 Mosaic",
+            "style": "West Coast Pilsner",
+            "beerId": "freedoms/tanshou-mosaic",
+            "url": "https://hopkotan.com/freedoms/tanshou-mosaic/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/a127a0b3276eb17cf3d0c1f39e220c8f-240x240.jpg"
         },
         {
             "name": "AKIRA囃子",
