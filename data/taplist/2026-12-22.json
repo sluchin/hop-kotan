@@ -1,0 +1,101 @@
+{
+    "date": "2026-12-22",
+    "sizes": [
+        {
+            "label": "M",
+            "ml": 310,
+            "yen": 750
+        },
+        {
+            "label": "L",
+            "ml": 420,
+            "yen": 900
+        }
+    ],
+    "taps": [
+        {
+            "name": "upopo",
+            "style": "PILSNER",
+            "beerId": "originals/upopo",
+            "url": "https://hopkotan.com/originals/#upopo",
+            "imageUrl": "https://hopkotan.com/img/tap-upopo.jpg"
+        },
+        {
+            "name": "nonno",
+            "style": "PALE ALE",
+            "beerId": "originals/nonno",
+            "url": "https://hopkotan.com/originals/#nonno",
+            "imageUrl": "https://hopkotan.com/img/tap-nonno.jpg"
+        },
+        {
+            "name": "haskap",
+            "style": "FRUITS ALE",
+            "beerId": "originals/haskap",
+            "url": "https://hopkotan.com/originals/#haskap",
+            "imageUrl": "https://hopkotan.com/img/tap-haskap.jpg"
+        },
+        {
+            "name": "kunne (HOP KOTAN ORIGINALS)",
+            "style": "Schwarz",
+            "beerId": "freedoms/kunne-hop-kotan-originals",
+            "url": "https://hopkotan.com/freedoms/kunne-hop-kotan-originals/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
+        },
+        {
+            "name": "awta 2026",
+            "style": "Grape Sour Ale",
+            "beerId": "originalsplus/awta-2026",
+            "url": "https://hopkotan.com/originalsplus/awta-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/5936021631ce5abb0fe74411b2c21b6f-240x240.jpg"
+        },
+        {
+            "name": "Saison 2026",
+            "style": "Harvest Saison",
+            "beerId": "harvest_brew/saison-2026",
+            "url": "https://hopkotan.com/harvest_brew/saison-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg"
+        },
+        {
+            "name": "Rauch 2026",
+            "style": "Harvest Rauch",
+            "beerId": "harvest_brew/rauch-2026",
+            "url": "https://hopkotan.com/harvest_brew/rauch-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Rauch-2026-240x240.jpg"
+        },
+        {
+            "name": "単勝 Mosaic",
+            "style": "West Coast Pilsner",
+            "beerId": "freedoms/tanshou-mosaic",
+            "url": "https://hopkotan.com/freedoms/tanshou-mosaic/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/a127a0b3276eb17cf3d0c1f39e220c8f-240x240.jpg"
+        },
+        {
+            "name": "AKIRA ACT",
+            "style": "Belgian Tripel",
+            "beerId": "freedoms/akira-act",
+            "url": "https://hopkotan.com/freedoms/akira-act/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/AKIRA-ACT-240x240.jpg"
+        },
+        {
+            "name": "AKIRAの休日",
+            "style": "Bohemian-Style Pilsner",
+            "beerId": "freedoms/akira-no-kyuujitsu",
+            "url": "https://hopkotan.com/freedoms/akira-no-kyuujitsu/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/03bb1c25487fe35d6fe947a99b84b67a-240x240.jpg"
+        },
+        {
+            "name": "隣の芝生は苦い",
+            "style": "West Coast IPA",
+            "beerId": "freedoms/tonari-no-sibahu-ha-hoppy",
+            "url": "https://hopkotan.com/freedoms/tonari-no-sibahu-ha-hoppy/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/fc04062f0e0881e413088db20c68342c-240x240.jpg"
+        },
+        {
+            "name": "BEER KOTAN IPA",
+            "style": "American IPA",
+            "beerId": "freedoms/beer-kotan-ipa",
+            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2020/12/BEER-KOTAN-IPA-240x240.jpg"
+        }
+    ]
+}
