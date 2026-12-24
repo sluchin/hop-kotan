@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "sizes": [
         {
             "label": "M",
@@ -70,11 +70,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/a127a0b3276eb17cf3d0c1f39e220c8f-240x240.jpg"
         },
         {
-            "name": "AKIRA ACT",
-            "style": "Belgian Tripel",
-            "beerId": "freedoms/akira-act",
-            "url": "https://hopkotan.com/freedoms/akira-act/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/02/AKIRA-ACT-240x240.jpg"
+            "name": "Kotan’s Brut Returns",
+            "style": "Brut Beer",
+            "beerId": "freedoms/kotans-brut-returns",
+            "url": "https://hopkotan.com/freedoms/kotans-brut-returns/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/06/Kotans-Brut-Returns-240x240.jpg"
         },
         {
             "name": "AKIRAの休日",
