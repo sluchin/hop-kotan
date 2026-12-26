@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "sizes": [
         {
             "label": "M",
@@ -42,11 +42,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
         },
         {
-            "name": "awta 2026",
-            "style": "Grape Sour Ale",
-            "beerId": "originalsplus/awta-2026",
-            "url": "https://hopkotan.com/originalsplus/awta-2026/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/5936021631ce5abb0fe74411b2c21b6f-240x240.jpg"
+            "name": "sorachi super kamuy 2026",
+            "style": "Dry Lager",
+            "beerId": "originalsplus/sorachi-super-kamuy-2026",
+            "url": "https://hopkotan.com/originalsplus/sorachi-super-kamuy-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/91dada5fc44f98d438c6f2f0b5547f71-240x240.jpg"
         },
         {
             "name": "Saison 2026",
@@ -84,11 +84,11 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/03bb1c25487fe35d6fe947a99b84b67a-240x240.jpg"
         },
         {
-            "name": "sorachi super kamuy 2026",
-            "style": "Dry Lager",
-            "beerId": "originalsplus/sorachi-super-kamuy-2026",
-            "url": "https://hopkotan.com/originalsplus/sorachi-super-kamuy-2026/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/91dada5fc44f98d438c6f2f0b5547f71-240x240.jpg"
+            "name": "金剛力士",
+            "style": "Double IPA",
+            "beerId": "freedoms/kongorikishi",
+            "url": "https://hopkotan.com/freedoms/kongorikishi/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/11/4c14e731830dda5e20e775ec9dffded7-240x240.jpg"
         },
         {
             "name": "BEER KOTAN IPA",
