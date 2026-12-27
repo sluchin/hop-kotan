@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "sizes": [
         {
             "label": "M",
@@ -63,25 +63,25 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Rauch-2026-240x240.jpg"
         },
         {
-            "name": "単勝 Mosaic",
-            "style": "West Coast Pilsner",
-            "beerId": "freedoms/tanshou-mosaic",
-            "url": "https://hopkotan.com/freedoms/tanshou-mosaic/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/a127a0b3276eb17cf3d0c1f39e220c8f-240x240.jpg"
+            "name": "Night Walker",
+            "style": "Black IPA",
+            "beerId": "freedoms/night-walker",
+            "url": "https://hopkotan.com/freedoms/night-walker/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/Night-Walker-240x240.jpg"
         },
         {
-            "name": "Kotan’s Brut Returns",
-            "style": "Brut Beer",
-            "beerId": "freedoms/kotans-brut-returns",
-            "url": "https://hopkotan.com/freedoms/kotans-brut-returns/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/06/Kotans-Brut-Returns-240x240.jpg"
+            "name": "Pollux",
+            "style": "Modern IPA",
+            "beerId": "freedoms/pollux",
+            "url": "https://hopkotan.com/freedoms/pollux/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/07/Pollux-240x240.jpg"
         },
         {
-            "name": "AKIRAの休日",
-            "style": "Bohemian-Style Pilsner",
-            "beerId": "freedoms/akira-no-kyuujitsu",
-            "url": "https://hopkotan.com/freedoms/akira-no-kyuujitsu/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/05/03bb1c25487fe35d6fe947a99b84b67a-240x240.jpg"
+            "name": "Ongoing",
+            "style": "American IPA",
+            "beerId": "freedoms/ongoing",
+            "url": "https://hopkotan.com/freedoms/ongoing/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/07/Ongoing-240x240.jpg"
         },
         {
             "name": "金剛力士",
