@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "sizes": [
         {
             "label": "M",
@@ -49,18 +49,18 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/91dada5fc44f98d438c6f2f0b5547f71-240x240.jpg"
         },
         {
-            "name": "Saison 2026",
-            "style": "Harvest Saison",
-            "beerId": "harvest_brew/saison-2026",
-            "url": "https://hopkotan.com/harvest_brew/saison-2026/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Saison-2026-240x240.jpg"
+            "name": "Full Throttle",
+            "style": "American IPA",
+            "beerId": "freedoms/full-throttle",
+            "url": "https://hopkotan.com/freedoms/full-throttle/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/04/Full-Throttle-240x240.jpg"
         },
         {
-            "name": "Rauch 2026",
-            "style": "Harvest Rauch",
-            "beerId": "harvest_brew/rauch-2026",
-            "url": "https://hopkotan.com/harvest_brew/rauch-2026/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/10/Harvest-Rauch-2026-240x240.jpg"
+            "name": "異邦",
+            "style": "Midwest IPA",
+            "beerId": "freedoms/異邦",
+            "url": "https://hopkotan.com/freedoms/%e7%95%b0%e9%82%a6/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/c7836a46086774804dffbf957dc3542b-240x240.jpg"
         },
         {
             "name": "Night Walker",
@@ -70,18 +70,18 @@
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/Night-Walker-240x240.jpg"
         },
         {
+            "name": "隣の芝生は苦い",
+            "style": "West Coast IPA",
+            "beerId": "freedoms/tonari-no-sibahu-ha-hoppy",
+            "url": "https://hopkotan.com/freedoms/tonari-no-sibahu-ha-hoppy/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/fc04062f0e0881e413088db20c68342c-240x240.jpg"
+        },
+        {
             "name": "Pollux",
             "style": "Modern IPA",
             "beerId": "freedoms/pollux",
             "url": "https://hopkotan.com/freedoms/pollux/",
             "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/07/Pollux-240x240.jpg"
-        },
-        {
-            "name": "Ongoing",
-            "style": "American IPA",
-            "beerId": "freedoms/ongoing",
-            "url": "https://hopkotan.com/freedoms/ongoing/",
-            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/07/Ongoing-240x240.jpg"
         },
         {
             "name": "金剛力士",
