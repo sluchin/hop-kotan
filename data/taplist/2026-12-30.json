@@ -1,0 +1,101 @@
+{
+    "date": "2026-12-30",
+    "sizes": [
+        {
+            "label": "M",
+            "ml": 310,
+            "yen": 750
+        },
+        {
+            "label": "L",
+            "ml": 420,
+            "yen": 900
+        }
+    ],
+    "taps": [
+        {
+            "name": "upopo",
+            "style": "PILSNER",
+            "beerId": "originals/upopo",
+            "url": "https://hopkotan.com/originals/#upopo",
+            "imageUrl": "https://hopkotan.com/img/tap-upopo.jpg"
+        },
+        {
+            "name": "nonno",
+            "style": "PALE ALE",
+            "beerId": "originals/nonno",
+            "url": "https://hopkotan.com/originals/#nonno",
+            "imageUrl": "https://hopkotan.com/img/tap-nonno.jpg"
+        },
+        {
+            "name": "haskap",
+            "style": "FRUITS ALE",
+            "beerId": "originals/haskap",
+            "url": "https://hopkotan.com/originals/#haskap",
+            "imageUrl": "https://hopkotan.com/img/tap-haskap.jpg"
+        },
+        {
+            "name": "kunne (HOP KOTAN ORIGINALS)",
+            "style": "Schwarz",
+            "beerId": "freedoms/kunne-hop-kotan-originals",
+            "url": "https://hopkotan.com/freedoms/kunne-hop-kotan-originals/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2025/07/originals-kunne-240x240.png"
+        },
+        {
+            "name": "sorachi super kamuy 2026",
+            "style": "Dry Lager",
+            "beerId": "originalsplus/sorachi-super-kamuy-2026",
+            "url": "https://hopkotan.com/originalsplus/sorachi-super-kamuy-2026/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/91dada5fc44f98d438c6f2f0b5547f71-240x240.jpg"
+        },
+        {
+            "name": "Full Throttle",
+            "style": "American IPA",
+            "beerId": "freedoms/full-throttle",
+            "url": "https://hopkotan.com/freedoms/full-throttle/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/04/Full-Throttle-240x240.jpg"
+        },
+        {
+            "name": "異邦",
+            "style": "Midwest IPA",
+            "beerId": "freedoms/異邦",
+            "url": "https://hopkotan.com/freedoms/%e7%95%b0%e9%82%a6/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/c7836a46086774804dffbf957dc3542b-240x240.jpg"
+        },
+        {
+            "name": "Night Walker",
+            "style": "Black IPA",
+            "beerId": "freedoms/night-walker",
+            "url": "https://hopkotan.com/freedoms/night-walker/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/08/Night-Walker-240x240.jpg"
+        },
+        {
+            "name": "隣の芝生は苦い",
+            "style": "West Coast IPA",
+            "beerId": "freedoms/tonari-no-sibahu-ha-hoppy",
+            "url": "https://hopkotan.com/freedoms/tonari-no-sibahu-ha-hoppy/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/12/fc04062f0e0881e413088db20c68342c-240x240.jpg"
+        },
+        {
+            "name": "epitta 2026 -Sorachi Ace IPA-",
+            "style": "American IPA",
+            "beerId": "originalsplus/epitta-2026-sorachi-ace-ipa",
+            "url": "https://hopkotan.com/originalsplus/epitta-2026-sorachi-ace-ipa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/09/2438d4107f018a8052ba8ce6b4fa07a6-240x240.jpg"
+        },
+        {
+            "name": "金剛力士",
+            "style": "Double IPA",
+            "beerId": "freedoms/kongorikishi",
+            "url": "https://hopkotan.com/freedoms/kongorikishi/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2026/11/4c14e731830dda5e20e775ec9dffded7-240x240.jpg"
+        },
+        {
+            "name": "BEER KOTAN IPA",
+            "style": "American IPA",
+            "beerId": "freedoms/beer-kotan-ipa",
+            "url": "https://hopkotan.com/freedoms/beer-kotan-ipa/",
+            "imageUrl": "https://hopkotan.com/wpcms/wp-content/uploads/2020/12/BEER-KOTAN-IPA-240x240.jpg"
+        }
+    ]
+}
