@@ -94,6 +94,7 @@ class MainActivity : AppCompatActivity() {
         registerForActivityResult(ActivityResultContracts.RequestPermission()) {}
             .launch(Manifest.permission.POST_NOTIFICATIONS)
         NewBeerWorker.schedule(this)
+        ignoreBatteryOptimization()
         // 作り直されたとき (回転, ダークモードの切り替え, メモリ不足での終了) に, 同じタブとメニューのページを
         // 開き直す (QR コードを読み直さなくてよい)
         savedStateRegistry.registerSavedStateProvider(STATE_KEY) {
